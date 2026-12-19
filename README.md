@@ -1,5 +1,7 @@
 # agent-obs-guard
 
+[![CI](https://github.com/nazaa-arch/agent-obs-guard/actions/workflows/ci.yml/badge.svg)](https://github.com/nazaa-arch/agent-obs-guard/actions/workflows/ci.yml) ![Update](https://img.shields.io/badge/label-update%20%7C%202026--12--19-2ea44f) ![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)
+
 SDK, guardrails, dan dasbor lokal *open-source* untuk **observability & evaluasi agen AI di produksi** — melacak biaya token, latensi (p50/p95), tingkat keberhasilan *tool call*, serta peringatan anggaran dan SLA tanpa dependensi eksternal.
 
 ## Fitur Utama
